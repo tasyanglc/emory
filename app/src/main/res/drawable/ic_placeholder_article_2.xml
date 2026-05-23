@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="120dp"
+    android:viewportWidth="200"
+    android:viewportHeight="120">
+    <!-- Gradient background -->
+    <path
+        android:fillColor="#ECE6F6"
+        android:pathData="M0,0 H200 V120 H0 Z" />
+    <!-- Concentric calming circles representing breathing waves -->
+    <path
+        android:strokeColor="#A78BFA"
+        android:strokeWidth="1.5"
+        android:pathData="M100,60m-50,0a50,50 0,1 1,100 0a50,50 0,1 1,-100 0" />
+    <path
+        android:strokeColor="#7C5CFC"
+        android:strokeWidth="2"
+        android:pathData="M100,60m-35,0a35,35 0,1 1,70 0a35,35 0,1 1,-70 0" />
+    <path
+        android:fillColor="#F9A8D4"
+        android:pathData="M100,60m-20,0a20,20 0,1 1,40 0a20,20 0,1 1,-20 0" />
+    <!-- Wave lines -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M20,90 Q50,70 100,90 T180,90" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M30,30 Q70,45 100,30 T170,30" />
+    <!-- Tiny star/sparkles -->
+    <path
+        android:fillColor="#7C5CFC"
+        android:pathData="M30,55 L32,58 L35,59 L32,60 L30,63 L28,60 L25,59 L28,58 Z" />
+    <path
+        android:fillColor="#F9A8D4"
+        android:pathData="M170,55 L172,58 L175,59 L172,60 L170,63 L168,60 L165,59 L168,58 Z" />
+</vector>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Background card -->
+    <path
+        android:fillColor="#ECE6F6"
+        android:pathData="M10,10 H110 V110 H10 Z" />
+    <!-- Mountains -->
+    <path
+        android:fillColor="#A78BFA"
+        android:pathData="M10,80 L35,45 L70,90 L90,65 L110,95 V110 H10 Z" />
+    <!-- Mountains shade/foreground -->
+    <path
+        android:fillColor="#7C5CFC"
+        android:pathData="M45,70 L70,35 L110,85 V110 H45 Z" />
+    <!-- Sun -->
+    <path
+        android:fillColor="#F9A8D4"
+        android:pathData="M90,35m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+</vector>

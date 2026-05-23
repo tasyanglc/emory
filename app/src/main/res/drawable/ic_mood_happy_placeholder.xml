@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Face Circle -->
+    <path
+        android:fillColor="#F9A8D4"
+        android:pathData="M24,24m-20,0a20,20 0,1 1,40 0a20,20 0,1 1,-40 0" />
+    <!-- Eyes -->
+    <path
+        android:fillColor="#2B2238"
+        android:pathData="M17,20m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+    <path
+        android:fillColor="#2B2238"
+        android:pathData="M31,20m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+    <!-- Smile -->
+    <path
+        android:fillColor="#2B2238"
+        android:pathData="M24,32c-4.4,0 -8,-2.6 -8,-5.8h16c0,3.2 -3.6,5.8 -8,5.8z" />
+</vector>

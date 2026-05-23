@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/background_color"
+    android:gravity="start">
+
+    <ImageView
+        android:id="@+id/ivOnboarding"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:src="@drawable/ic_onboarding_placeholder"
+        android:layout_marginTop="40dp"
+        android:contentDescription="Onboarding Image" />
+
+    <!-- Dot Indicators placed above title -->
+    <LinearLayout
+        android:id="@+id/llIndicators"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="32dp"
+        android:layout_gravity="start">
+        <View
+            android:id="@+id/indicator1"
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:background="@drawable/selected_dot" />
+        <View
+            android:id="@+id/indicator2"
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/unselected_dot" />
+        <View
+            android:id="@+id/indicator3"
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/unselected_dot" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvOnboardingTitle"
+        style="@style/Emory.Text.Title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Track your emotions daily"
+        android:gravity="start"
+        android:layout_marginTop="20dp" />
+
+    <TextView
+        android:id="@+id/tvOnboardingDesc"
+        style="@style/Emory.Text.Body"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Capture your feelings, thoughts, and little moments every day in a calm and comforting space."
+        android:gravity="start"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="40dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnNext"
+        style="@style/Emory.Button"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginBottom="24dp"
+        android:text="Next" />
+
+</LinearLayout>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/background_color">
+
+    <!-- Top drag handle -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:background="@color/border"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Article Image -->
+    <ImageView
+        android:id="@+id/ivBsArticleImage"
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/ic_image_placeholder"
+        android:background="@color/background_2" />
+
+    <!-- Article Title -->
+    <TextView
+        android:id="@+id/tvBsArticleTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Article Title"
+        android:textColor="@color/text_primary"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:layout_marginTop="16dp" />
+
+    <!-- Article Mood Tag -->
+    <TextView
+        android:id="@+id/tvBsArticleMood"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="HAPPY"
+        android:textColor="@color/primary"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        android:background="#ECE6F6"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="4dp"
+        android:layout_marginTop="8dp" />
+
+    <!-- Article Content -->
+    <TextView
+        android:id="@+id/tvBsArticleDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Full description of the article..."
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp"
+        android:lineSpacingMultiplier="1.2"
+        android:layout_marginTop="16dp" />
+
+    <!-- Got it Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnBsClose"
+        style="@style/Emory.Button"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginTop="24dp"
+        android:text="Got It" />
+
+</LinearLayout>

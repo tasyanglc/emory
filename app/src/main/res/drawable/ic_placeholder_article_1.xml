@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="120dp"
+    android:viewportWidth="200"
+    android:viewportHeight="120">
+    <!-- Gradient background -->
+    <path
+        android:fillColor="#ECE6F6"
+        android:pathData="M0,0 H200 V120 H0 Z" />
+    <!-- Floating pastel bubbles/circles -->
+    <path
+        android:fillColor="#A78BFA"
+        android:pathData="M40,30m-20,0a20,20 0,1 1,40 0a20,20 0,1 1,-40 0" />
+    <path
+        android:fillColor="#F9A8D4"
+        android:pathData="M160,80m-30,0a30,30 0,1 1,60 0a30,30 0,1 1,-30 0" />
+    <path
+        android:fillColor="#7C5CFC"
+        android:pathData="M120,40m-15,0a15,15 0,1 1,30 0a15,15 0,1 1,-30 0" />
+    <!-- A cute cup of coffee/tea or hot drink representing small daily joy -->
+    <!-- Mug Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M80,60 C80,85 100,95 120,95 C140,95 140,85 140,60 Z" />
+    <!-- Handle -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:pathData="M138,65 C148,65 148,80 138,80" />
+    <!-- Happy steam -->
+    <path
+        android:strokeColor="#7C5CFC"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M95,45 Q100,35 95,25" />
+    <path
+        android:strokeColor="#7C5CFC"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M110,48 Q115,38 110,28" />
+    <path
+        android:strokeColor="#7C5CFC"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M125,45 Q130,35 125,25" />
+    <!-- Small star -->
+    <path
+        android:fillColor="#F9A8D4"
+        android:pathData="M50,75 L52,80 L57,81 L52,82 L50,87 L48,82 L43,81 L48,80 Z" />
+</vector>
